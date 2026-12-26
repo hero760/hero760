@@ -1,10 +1,10 @@
 # Hey, I'm Blitz
 
-**IT professional | Endpoint and Microsoft 365 admin | Linux daily driver | Homelabber**
+**IT professional | End-user support and device management | Linux daily driver | Homelabber**
 
 *Who let the dog in the server rack?*
 
-By day I look after devices, identities and the people using them. After hours I build a homelab, break it, and write down what I learned at **[blog.blitzthedog.com](https://blog.blitzthedog.com)**.
+By day I support people and the devices and systems they rely on. After hours I build a homelab, break it, and write down what I learned at **[blog.blitzthedog.com](https://blog.blitzthedog.com)**.
 
 ## At a glance
 
