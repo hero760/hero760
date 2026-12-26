@@ -1,0 +1,22 @@
+name: Update latest blog posts
+
+on:
+  schedule:
+    - cron: "17 11 * * *" # once a day, 11:17 UTC
+  workflow_dispatch: # adds a "Run workflow" button in the Actions tab
+
+permissions:
+  contents: write # lets the job commit the updated README to this repo
+
+jobs:
+  update-readme:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out the repo
+        uses: actions/checkout@v4
+
+      - name: Update the post list in README.md
+        uses: gautamkrishnar/blog-post-workflow@v1
+        with:
+          feed_list: "https://blog.blitzthedog.com/feed.xml"
+          max_post_count: 5

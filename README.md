@@ -1,16 +1,65 @@
-## Hi there 👋
+# Hey, I'm Blitz
 
-<!--
-**hero760/hero760** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**IT professional | Endpoint and Microsoft 365 admin | Linux daily driver | Homelabber**
 
-Here are some ideas to get you started:
+*Who let the dog in the server rack?*
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+By day I look after devices, identities and the people using them. After hours I build a homelab, break it, and write down what I learned at **[blog.blitzthedog.com](https://blog.blitzthedog.com)**.
+
+## At a glance
+
+|                  |                                                                                                                              |
+| ---------------- | ---------------------------------------------------------------------------------------------------------------------------- |
+| **Day job**      | End-user support, device management and enterprise systems: Microsoft 365, Entra ID, Jamf Pro                                |
+| **Homelab**      | Debian on an Intel NUC, with everything in Docker Compose                                                                    |
+| **Network**      | UniFi with segmented VLANs and a zone-based firewall                                                                         |
+| **Desktop**      | CachyOS and KDE Plasma on AMD, gaming included                                                                               |
+| **Home theater** | 7.2 surround built around a Denon receiver and Apple TV                                                                      |
+| **Cares about**  | Privacy by default, less dependence on big tech, being honest about what broke, and making time for friends and a good trail |
+| **Lives by**     | Make today better than yesterday                                                                                             |
+
+## Featured: the homelab rebuild
+
+A power event killed both drives in my 20 TB RAID-0 media server. Instead of rebuilding it, I asked what the server was really for, then replaced it with something smaller that mostly looks after itself.
+
+```mermaid
+flowchart LR
+    subgraph server["Homelab server"]
+        proxy["Reverse proxy<br/>local HTTPS"] --> apps["Self-hosted apps"]
+        manager["Container manager<br/>updates and backups"] --> apps
+        manager --> backups[("Encrypted backups")]
+    end
+    manager -->|"alerts"| phone["Phone"]
+    backups -->|"read-only pull"| desktop["Desktop"]
+    desktop -->|"sync"| offsite[("Off-site copy")]
+```
+
+Three rules shape it:
+
+- **Small on purpose.** It runs services. It isn't a place to hoard data.
+- **Hands-off until something breaks.** Updates are automatic, and alerts tell me when to step in.
+- **Assume the server gets hacked.** The desktop pulls the backups, so the server never holds a login that could wipe the off-site copy.
+
+**[Read the whole series →](https://blog.blitzthedog.com/tags/homelab/)**
+
+## Latest posts
+
+- [Homelab Rebuild, Part 3: Backups I've Actually Restored](https://blog.blitzthedog.com/posts/homelab-rebuild-part-3-backups-i-have-restored/)
+- [Homelab Rebuild, Part 2: Hands-Off Updates with Dockhand](https://blog.blitzthedog.com/posts/homelab-rebuild-part-2-hands-off-updates-with-dockhand/)
+- [Proton → Tuta → Fastmail: What It Took to Leave Proton](https://blog.blitzthedog.com/posts/proton-tuta-fastmail-what-it-took-to-leave-proton/)
+- [Homelab Rebuild, Part 1: Stream, Don't Store](https://blog.blitzthedog.com/posts/homelab-rebuild-part-1-stream-don-t-store/)
+- [Building This Blog: GitHub Pages, Chirpy, and a CMS](https://blog.blitzthedog.com/posts/building-this-blog-github-pages-chirpy-and-a-cms/)
+
+## What I'm usually up to
+
+- **Building:** adding to the homelab, then making it need less of me
+- **Learning:** Python, with my practice code in [learn-100daysofpython](https://github.com/hero760/learn-100daysofpython)
+- **Tuning:** getting Linux to do everything I want from a desktop, games included
+- **Writing:** what broke, what fixed it and what I'd do differently
+
+## Away from the keyboard
+
+- **Moving:** I lift at the gym, hike when I can get to a trail, and rack up walking-pad miles while watching a show.
+- **Gaming:** *Warframe* is the one I keep coming back to. I once built a spreadsheet to track 840 pieces of its gear, so the IT brain doesn't fully switch off. Beyond that, it's shooters, RPGs, real-time strategy and some VR.
+- **Watching:** anime, often on that same walking pad.
+- **People:** time with friends, no server rack required.
