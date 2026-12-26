@@ -8,9 +8,8 @@ By day I look after devices, identities and the people using them. After hours I
 
 ## At a glance
 
-|                  |                                                                                                                              |
-| ---------------- | ---------------------------------------------------------------------------------------------------------------------------- |
 | **Day job**      | End-user support, device management and enterprise systems: Microsoft 365, Entra ID, Jamf Pro                                |
+| ---------------- | ---------------------------------------------------------------------------------------------------------------------------- |
 | **Homelab**      | Debian on an Intel NUC, with everything in Docker Compose                                                                    |
 | **Network**      | UniFi with segmented VLANs and a zone-based firewall                                                                         |
 | **Desktop**      | CachyOS and KDE Plasma on AMD, gaming included                                                                               |
