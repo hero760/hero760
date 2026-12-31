@@ -45,11 +45,11 @@ Three rules shape it:
 ## Latest posts
 
 <!-- BLOG-POST-LIST:START -->
+- [Running an AI Agent on an Old NUC: Hermes, Dockhand, and Telegram](https://blog.blitzthedog.com/posts/running-an-ai-agent-on-an-old-nuc-hermes-dockhand-and-telegram/)
 - [Homelab Rebuild, Part 4: Home Assistant on a Locked-Down VLAN](https://blog.blitzthedog.com/posts/homelab-rebuild-part-4-home-assistant-on-a-locked-down-vlan/)
 - [Homelab Rebuild, Part 3: Backups I&#39;ve Actually Restored](https://blog.blitzthedog.com/posts/homelab-rebuild-part-3-backups-i-have-restored/)
 - [Homelab Rebuild, Part 2: Hands-Off Updates with Dockhand](https://blog.blitzthedog.com/posts/homelab-rebuild-part-2-hands-off-updates-with-dockhand/)
 - [Proton → Tuta → Fastmail: What It Took to Leave Proton](https://blog.blitzthedog.com/posts/proton-tuta-fastmail-what-it-took-to-leave-proton/)
-- [Homelab Rebuild, Part 1: Stream, Don&#39;t Store](https://blog.blitzthedog.com/posts/homelab-rebuild-part-1-stream-don-t-store/)
 <!-- BLOG-POST-LIST:END -->
 
 ## What I'm usually up to
